@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhuvaneshwari V | Portfolio</title>
+
+<style>
+
+/* ===== Global Styling ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    background: #f5f7fa;
+    color: #333;
+}
+
+/* ===== Header Section ===== */
+
+header {
+    height: 100vh;
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3rem;
+}
+
+header p {
+    margin: 15px 0;
+    font-size: 1.2rem;
+}
+
+header a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: white;
+    color: #1e3c72;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+header a:hover {
+    background: #ffd700;
+}
+
+/* ===== Section Styling ===== */
+
+section {
+    padding: 60px 10%;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #1e3c72;
+}
+
+/* ===== About Section ===== */
+
+.about-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.about-container img {
+    width: 250px;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.about-text {
+    max-width: 500px;
+}
+
+/* ===== Skills Section ===== */
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.skill-card {
+    background: white;
+    padding: 20px;
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+/* ===== Contact Section ===== */
+
+.contact {
+    text-align: center;
+}
+
+.contact a {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+    background: #0a66c2;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.contact a:hover {
+    background: #004182;
+}
+
+/* ===== Footer ===== */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1e3c72;
+    color: white;
+}
+
+/* ===== Responsive Design ===== */
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .about-container {
+        flex-direction: column;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===== Hero Section ===== -->
+
+<header>
+    <h1>Bhuvaneshwari V</h1>
+    <p>Aspiring Web Developer | Engineering Student | Tech Enthusiast</p>
+    <a href="https://www.linkedin.com/in/bhuvaneshwari-v-703696356/" target="_blank">
+        Connect on LinkedIn
+    </a>
+</header>
+
+<!-- ===== About Section ===== -->
+
+<section>
+    <h2>About Me</h2>
+    <div class="about-container">
+       <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Profile Photo">
+
+        <div class="about-text">
+            <p>
+                I am a passionate engineering student with strong interest in 
+                Web Development, AI/ML, and Software Engineering. 
+                I enjoy building clean, responsive websites and continuously 
+                improving my technical skills.
+            </p>
+            <p>
+                My goal is to secure a high-paying tech role and build a 
+                stable and successful career in the IT industry.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Skills Section ===== -->
+
+<section>
+    <h2>My Skills</h2>
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <h3>Programming</h3>
+            <ul>
+                <li>Python</li>
+                <li>Java</li>
+                <li>Basic JavaScript</li>
+            </ul>
+        </div>
+
+        <div class="skill-card">
+            <h3>Web Development</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Responsive Design</li>
+            </ul>
+        </div>
+
+        <div class="skill-card">
+            <h3>Database</h3>
+            <ul>
+                <li>SQL</li>
+                <li>DBMS Concepts</li>
+            </ul>
+        </div>
+
+        <div class="skill-card">
+            <h3>Tools</h3>
+            <ul>
+                <li>Git & GitHub</li>
+                <li>VS Code</li>
+                <li>Browser DevTools</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== Contact Section ===== -->
+
+<section class="contact">
+    <h2>Contact Me</h2>
+    <p>Email: bhuvana261103@gmail.com</p>
+    <a href="https://www.linkedin.com/in/bhuvaneshwari-v-703696356/" target="_blank">
+        LinkedIn Profile
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Bhuvaneshwari V | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+body{
+font-family: Arial;
+background:#f4f4f4;
+text-align:center;
+}
+
+form{
+background:white;
+padding:20px;
+width:320px;
+margin:auto;
+border-radius:8px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+input{
+width:90%;
+padding:10px;
+margin:8px 0;
+border:2px solid #ccc;
+border-radius:5px;
+}
+
+input.valid{
+border-color:green;
+}
+
+input.invalid{
+border-color:red;
+}
+
+button{
+padding:10px 20px;
+background:#3498db;
+color:white;
+border:none;
+cursor:pointer;
+margin-top:10px;
+}
+
+button:hover{
+background:#2980b9;
+}
+
+.error{
+color:red;
+font-size:12px;
+height:14px;
+}
+
+#successMessage{
+color:green;
+font-weight:bold;
+margin-top:10px;
+}

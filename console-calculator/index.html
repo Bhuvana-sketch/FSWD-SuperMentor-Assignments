@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Console Calculator</title>
+</head>
+<body>
+
+<h2>Console Calculator</h2>
+<p>Open browser console (Press F12 → Console) to see the output.</p>
+
+<script>
+
+// Addition
+function add(a, b) {
+    console.log("Addition:", a + b);
+}
+
+// Subtraction
+function subtract(a, b) {
+    console.log("Subtraction:", a - b);
+}
+
+// Multiplication
+function multiply(a, b) {
+    console.log("Multiplication:", a * b);
+}
+
+// Division
+function divide(a, b) {
+    if (b === 0) {
+        console.log("Cannot divide by zero");
+    } else {
+        console.log("Division:", a / b);
+    }
+}
+
+// Modulus
+function modulus(a, b) {
+    console.log("Modulus:", a % b);
+}
+
+// Example runs
+add(10,5);
+subtract(10,5);
+multiply(10,5);
+divide(10,5);
+modulus(10,3);
+
+</script>
+
+</body>
+</html>
